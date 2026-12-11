@@ -3,22 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A student portfolio exploring networks, distributed computing and data.">
-  <title>Xinchi · Computing portfolio</title>
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f8faf9">
+  <meta name="description" content="Xinchi Wang's public computing projects. Explore experiments in evidence-grounded AI, tools for learning, and networking and distributed computing.">
+  <title>Xinchi Wang — Projects &amp; explorations</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a class="brand" href="#">X / portfolio</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a></nav></header>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="Xinchi Wang, home"><span class="brand-mark" aria-hidden="true">xw.</span><span>Xinchi Wang</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work">Selected work</a><a href="#projects">Projects</a><a href="#coursework">Coursework</a>
+    </nav>
+    <a class="header-github" href="https://github.com/hadsadkdbhh">GitHub profile</a>
+  </header>
+
   <main id="main">
-    <section class="hero" aria-labelledby="intro"><p class="eyebrow">LEARNING THROUGH BUILDING</p><h1 id="intro">Hi, I’m Xinchi.<br><span>I explore how systems connect.</span></h1><p class="intro">A student portfolio documenting my work in computer networks, distributed computing and data analysis.</p><a class="button" href="#projects">Explore my work <span aria-hidden="true">↗</span></a></section>
-    <section id="projects" aria-labelledby="projects-title"><div class="section-title"><h2 id="projects-title">Current explorations</h2><p>From packets to patterns.</p></div><div class="cards">
-      <article><span class="number" aria-hidden="true">01</span><p class="tag">NETWORKS</p><h3>Frames over sockets</h3><p>Exploring how TCP and UDP carry video frames, and how delivery behavior affects an application.</p><p class="status">In progress</p></article>
-      <article><span class="number" aria-hidden="true">02</span><p class="tag">DISTRIBUTED SYSTEMS</p><h3>Counting at different scales</h3><p>Studying the MapReduce model and comparing word-count workflows using Python, Hadoop and Spark.</p><p class="status">In progress</p></article>
-      <article><span class="number" aria-hidden="true">03</span><p class="tag">MACHINE LEARNING</p><h3>From data to decisions</h3><p>Learning how to prepare data, train a model and evaluate predictions with reproducible experiments.</p><p class="status">In progress</p></article>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A computing portfolio</p>
+        <h1 id="hero-title">Curious about<br>how things<br><em>connect.</em></h1>
+        <p class="hero-description">I’m Xinchi. I explore evidence-grounded AI, useful learning tools, and the systems that connect them.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#work">Explore my work</a><a class="text-link" href="#about">A little about me</a></div>
+      </div>
+      <figure class="hero-art">
+        <div class="art-heading"><span>IDEAS, CONNECTED</span><span class="art-label">A conceptual sketch</span></div>
+        <svg class="connection-graph" viewBox="0 0 520 440" role="img" aria-labelledby="graph-title graph-description">
+          <title id="graph-title">From source material to connected understanding</title>
+          <desc id="graph-description">An illustrative network joins documents, evidence and computing tools. This is a conceptual graphic, not an experimental result.</desc>
+          <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M 26 0 L 0 0 0 26" fill="none" stroke="#e4eae6" stroke-width="1"/></pattern></defs>
+          <rect width="520" height="440" fill="url(#grid)"/>
+          <g fill="none" stroke="#aabdb7" stroke-width="1.5"><path d="M105 110 C187 110 160 231 260 231"/><path d="M105 323 C189 323 174 231 260 231"/><path d="M260 231 C350 231 331 106 420 106"/><path d="M260 231 C343 231 336 334 420 334"/><path d="M105 110 L105 323" stroke-dasharray="5 6"/><path d="M420 106 L420 334" stroke-dasharray="5 6"/></g>
+          <g transform="translate(55 60)"><rect width="100" height="100" rx="12" fill="#fff" stroke="#c4d2cb"/><path d="M32 24h26l11 11v42H32z" fill="none" stroke="#1c5149" stroke-width="2"/><path d="M58 24v13h11M40 47h20M40 56h20M40 65h12" fill="none" stroke="#1c5149" stroke-width="2"/><text x="50" y="124" text-anchor="middle">SOURCE</text></g>
+          <g transform="translate(55 273)"><rect width="100" height="100" rx="12" fill="#edf3ef" stroke="#c4d2cb"/><path d="M39 33L24 50l15 17M61 33l15 17-15 17M55 27L45 73" fill="none" stroke="#1c5149" stroke-width="2.5" stroke-linecap="round"/><text x="50" y="124" text-anchor="middle">BUILD</text></g>
+          <g transform="translate(202 173)"><rect width="116" height="116" rx="18" fill="#193f3c"/><path d="M30 39L58 26l28 25-16 35-39-11zM30 39l40 47M58 26l12 60M31 75l55-24M30 39l56 12" fill="none" stroke="#9ebfb1" stroke-width="1.7"/><g fill="#d6ed9b" stroke="#193f3c" stroke-width="4"><circle cx="30" cy="39" r="6"/><circle cx="58" cy="26" r="6"/><circle cx="86" cy="51" r="6"/><circle cx="70" cy="86" r="6"/><circle cx="31" cy="75" r="6"/></g><text x="58" y="143" text-anchor="middle">CONNECT</text></g>
+          <g transform="translate(370 56)"><rect width="100" height="100" rx="12" fill="#d6ed9b" stroke="#bdd689"/><path d="M30 52l13 13 29-31" fill="none" stroke="#193f3c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="50" y="124" text-anchor="middle">VERIFY</text></g>
+          <g transform="translate(370 284)"><rect width="100" height="100" rx="12" fill="#fff" stroke="#c4d2cb"/><path d="M26 29h48v34H52L39 76V63H26z" fill="none" stroke="#1c5149" stroke-width="2" stroke-linejoin="round"/><path d="M36 41h28M36 51h20" stroke="#1c5149" stroke-width="2"/><text x="50" y="124" text-anchor="middle">EXPLAIN</text></g>
+        </svg>
+        <figcaption>Build a small thing. Follow the evidence. Understand the system.</figcaption>
+      </figure>
+    </section>
+
+    <div class="interest-strip wrap" aria-label="Areas of interest"><span>Evidence-grounded AI</span><span>Tools for learning</span><span>Networks &amp; distributed systems</span></div>
+
+    <section id="work" class="section wrap" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Ideas taking shape.</h2></div><p>Two projects that reflect<br class="desktop-break"> what I’m exploring.</p></div>
+      <div class="featured-grid">
+        <article class="feature feature-research" aria-labelledby="research-title">
+          <div class="feature-top"><span class="project-type">AI research prototype</span><span class="feature-symbol" aria-hidden="true">{ evidence }</span></div>
+          <div class="research-illustration" aria-hidden="true"><div class="source-chips"><span>Source</span><span>Query</span><span>Claim</span></div><div class="evidence-bridge"><span></span><b>Evidence<br>subgraph</b><span></span></div><div class="answer-chip">Answer</div></div>
+          <div class="feature-copy"><h3 id="research-title">EviGraph-RAG</h3><p>Exploring how compact evidence graphs can support retrieval-augmented generation and numerical reasoning grounded in source material.</p><a class="feature-link" href="https://github.com/hadsadkdbhh/evigraph-rag">Explore EviGraph-RAG</a></div>
+        </article>
+        <article class="feature feature-tools" aria-labelledby="tools-title">
+          <div class="feature-top"><span class="project-type">MCP · Windows</span><span class="feature-symbol" aria-hidden="true">[ tools ]</span></div>
+          <div class="tools-illustration" aria-hidden="true"><div class="tool-connector">MCP</div><div class="tool-lines"><span>Courses</span><span>Materials</span><span>Deadlines</span></div></div>
+          <div class="feature-copy"><h3 id="tools-title">XIPU MCP for Windows</h3><p>A Windows port of XIPU MCP, connecting MCP tools with XJTLU Learning Mall Core for course information and materials after school sign-in.</p><a class="feature-link" href="https://github.com/hadsadkdbhh/XIPU-MCP-Windows">Explore XIPU MCP</a><p class="upstream-credit">Based on <a href="https://github.com/xyx-chn/XIPU-MCP">XIPU-MCP by xyx-chn</a>.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section project-section wrap" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">Public project directory</p><h2 id="projects-title">Explore the repositories.</h2></div><a class="text-link" href="https://github.com/hadsadkdbhh?tab=repositories">View my GitHub repositories</a></div>
+      <p class="section-intro">Browse my public code, from research experiments to practical tools. Repository pages hold the latest documentation and limitations.</p>
+      <div class="directory-controls" id="directory-controls" hidden>
+        <div class="search-field"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><label class="visually-hidden" for="project-search">Search public projects</label><input id="project-search" type="search" placeholder="Search projects, topics, languages…" autocomplete="off"></div>
+        <button class="button button-outline" id="refresh-projects" type="button">Refresh from GitHub</button>
+      </div>
+      <div class="directory-toolbar"><div class="filters" id="project-filters" role="group" aria-label="Filter projects by category" hidden><button type="button" data-category="all" aria-pressed="true">All projects</button><button type="button" data-category="research" aria-pressed="false">Research</button><button type="button" data-category="tools" aria-pressed="false">Tools</button><button type="button" data-category="web" aria-pressed="false">Web</button><button type="button" data-category="other" aria-pressed="false" hidden>Other</button></div><p class="result-count" id="result-count" role="status" aria-live="polite">3 public projects</p></div>
+      <div class="project-list" id="project-list">
+        <article class="repo-row"><div class="repo-category">Research</div><div class="repo-details"><h3><a href="https://github.com/hadsadkdbhh/evigraph-rag">evigraph-rag</a></h3><p>An experimental RAG project that searches candidate evidence states, checks numerical support and generates answers from a compact support subgraph.</p><div class="repo-tags"><span>Python</span><span>RAG</span><span>Evidence verification</span></div></div><a class="repo-link" href="https://github.com/hadsadkdbhh/evigraph-rag" aria-label="View evigraph-rag on GitHub">Repository</a></article>
+        <article class="repo-row"><div class="repo-category">Tools</div><div class="repo-details"><h3><a href="https://github.com/hadsadkdbhh/XIPU-MCP-Windows">XIPU-MCP-Windows</a></h3><p>A Windows port of XIPU MCP for Learning Mall courses, downloadable materials and deadlines. School sign-in is required; the upstream project is credited in the repository.</p><div class="repo-tags"><span>TypeScript</span><span>Electron</span><span>MCP</span></div></div><a class="repo-link" href="https://github.com/hadsadkdbhh/XIPU-MCP-Windows" aria-label="View XIPU-MCP-Windows on GitHub">Repository</a></article>
+        <article class="repo-row"><div class="repo-category">Web</div><div class="repo-details"><h3><a href="https://github.com/hadsadkdbhh/csi205tc-portfolio">csi205tc-portfolio</a></h3><p>This GitHub Pages portfolio, connecting public projects with coursework in networking and distributed computing.</p><div class="repo-tags"><span>HTML</span><span>CSS</span><span>GitHub Pages</span></div></div><a class="repo-link" href="https://github.com/hadsadkdbhh/csi205tc-portfolio" aria-label="View csi205tc-portfolio on GitHub">Repository</a></article>
+      </div>
+      <div class="empty-state" id="empty-state" hidden><h3>No matching projects.</h3><p>Try a different search or show all project categories.</p><button class="button button-outline" type="button" id="reset-filters">Clear search and filters</button></div>
+      <p class="directory-note" id="directory-note" aria-live="polite">Public repositories only. Visit the GitHub profile for the current repository list.</p>
+      <noscript><p class="directory-note">The projects above are available without JavaScript. Visit GitHub to browse the current public repository list.</p></noscript>
+    </section>
+
+    <section id="coursework" class="coursework-band" aria-labelledby="coursework-title"><div class="wrap coursework-layout">
+      <div class="coursework-intro"><p class="eyebrow">Learning in practice</p><h2 id="coursework-title">From packets<br>to patterns.</h2><p class="course-name">CSI205TC<br>Networking and Distributed Computing</p><p>This site began with the GitHub Pages task in Q2. The course connects what happens on the network with how data is processed.</p><a class="text-link" href="https://github.com/hadsadkdbhh/csi205tc-portfolio">Explore this website’s source</a></div>
+      <div class="course-topics">
+        <article><h3>Networks beneath a webpage</h3><p>Using a published website to explore DNS resolution, connectivity, routing and packet inspection.</p><span class="topic-label">GitHub Pages · DNS · Wireshark</span></article>
+        <article><h3>Frames moving through sockets</h3><p>Understanding the trade-offs between TCP and UDP through streaming and application-level tests.</p><span class="topic-label">Socket programming · Transport protocols</span></article>
+        <article><h3>Data moving through systems</h3><p>Exploring MapReduce, Hadoop, Spark and machine learning, with attention to what the results can actually establish.</p><span class="topic-label">Distributed computing · Data analysis</span></article>
+      </div>
     </div></section>
-    <section id="about" class="about" aria-labelledby="about-title"><p class="eyebrow">ABOUT MY APPROACH</p><h2 id="about-title">Build. Measure. Understand.</h2><p>I am interested in understanding what happens behind the tools we use. My learning process combines small implementations, recorded experiments and honest reflection on their limitations.</p><p>This portfolio is a work in progress. Project descriptions reflect ongoing learning, rather than claims of completed professional work.</p></section>
+
+    <section id="about" class="section wrap about-layout" aria-labelledby="about-title"><div><p class="eyebrow">A little about me</p><h2 id="about-title">Build with curiosity.<br>Explain with evidence.</h2></div><div class="about-copy"><p>I’m Xinchi Wang, a computing student interested in how ideas become working systems. My projects bring together AI research experiments, tools for learning, and the foundations of networks and distributed computing.</p><p>I like starting with a concrete question, building something small, and examining its behaviour. These repositories document work in progress, including the choices and limitations that come with it.</p><a class="text-link" href="https://github.com/hadsadkdbhh">Follow the work on GitHub</a></div></section>
   </main>
-  <footer><p>Xinchi · Student portfolio</p><a href="#">Back to top ↑</a></footer>
+  <footer class="site-footer wrap"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">xw.</span><span>Xinchi Wang</span></a><p>Projects, experiments, and things I’m learning.</p><a class="text-link" href="#top">Back to top</a></footer>
 </body>
 </html>
